@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>CSS File</title>
+</head>
+<style>
+    #header {
+        text-decoration: dotted;color: brown;
+
+    }
+    .task {
+        text-decoration: double;color: blueviolet;
+    }
+    h3,h4 {
+        text-align: end;color: blue;
+    }
+</style>
+<link rel="stylesheet" href="./file.css">
+<body>
+    <h1 >How many types of CSS are there that can we write?</h1>
+    <h2>There are three types of CSS. We will describe them below here.</h2>
+    
+    <ol>
+        <li>Inline CSS</li>
+        <li>Internal CSS</li>
+        <li>Extarnal CSS</li>
+    </ol>
+    
+    <h1>Inline CSS:</h1>
+    <p>Whatever we write in thr attribute or what we give as a command that is called Inline CSS. Whatever we write with the style tag that is called CSS.</p>
+    <p>Example :</p>
+    <br>
+    <h1 style="text-align: justify;color:purple;">My name is Nowshin.</h1>
+     <h5><p>This is the example for Inline CSS.</p></h5>
+
+     <h1>Internal CSS :</h1>
+     <p>When we use the stlye tag into head tag and we make commands to change the text style that is called Internal CSS.
+    <ul><li>There is a rule that if there is "id" attribute in the heading opening tag then we have add # and then we have to write the id name and then we have to put {}, in the middle off this second bracket we have to put the command to change the style of the text.</li>
+        <li>There is another rule same as the "id" attribute if there is "class" attribute we have to put the "." dot sign then we have to write the class name and then put {} and style the text.</li>
+        <li>There is another rule if we want to style multiple text that we need to select the opening tag which we want to change then style it.</li>
+        <li>If we select the "*" star symbol then we can choose every single element and tag and then we can work on it.</li>
+    </ul></p>
+    <h2>Example :</h2>
+     <h1 id="header">CSS file.</h1>
+     <h2 class="task">This is my task file.</h2>
+     <h3>I love cats.</h3>
+     <h4>I love cats.</h4>
+     
+     <h1>External CSS:</h1>
+     <p> We have to create new file to do this External CSS.
+        Then we have to style which text we want to change then we have to use "link" tag into the head tag and we have to show the path to that file.
+     </p>
+     <h2>Example:</h2>
+     <h3> This is the example for External CSS.</h3> 
+</body>
+</html>
