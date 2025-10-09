@@ -1,0 +1,25 @@
+.list{
+    display: inline-block;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: aqua
+
+}
+
+.list li{
+      float: left;
+}
+
+.list li a{
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 20px 144px;
+    text-decoration: none;
+}
+.select li{
+    list-style-type: lower-roman;
+}
+    

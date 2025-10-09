@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS selector</title>
+    <link rel="stylesheet" href="./stylefile.css">
+    <style>
+        span, p, li{
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <ul class="list">
+        <li><a href="index.html"> homepage </a></li>
+        <li><a href="combinator.html"> combinator</a></li>
+        <li><a href="css selector.html"> css selector </a></li>
+        <li><a href="boxmodel.html"> box model </a></li>
+    </ul>
+    <div>
+        <h1>CSS Attribute Selectors :</h1>
+    <span>A CSS attribute selector selects elements that have a specific attribute or an attribute with a specific value.</span>
+       
+    <p> There are 3 types of CSS attribute selectors. They are:</p>
+    <ol>
+        <li>Inline Selectors</li>
+        <li>Internal Selectors</li>
+        <li>External Selectors</li>
+    </ol>
+    </div>
+    
+    <div>
+       <h2>Inline Selectors :</h2>
+        
+       <p>When we try to style a specific line and there are no other attributes present then 
+        we use the style attribute in the opening tag we command what kind of changes we
+        want in that line and that is called Inline attribute selectors.</p>
+
+        <span>EXP: 
+            <img src="./images/Inline selector.png" alt="">
+        </span>
+
+        <h2>Internal Selectors :</h2>
+
+<p>When there is another attribute added in the opening tag or there are multiple same 
+   tags we want to style them in the same way then we use the internal attribute selectors. 
+   These selectors are,
+</p>
+   
+    <h2>*Tag Selectors:</h2>
+
+    <p>We need to write the style tag into head tag and need to mention the tag name and then 
+       we need to put the curly braces and need to the property and property value to apply them.
+</p>
+    
+     <span>EXP:
+        <img src="./images/tag selector.png" alt="">
+     </span>
+
+     <h2>*Id Selectors :</h2>
+
+     <p>When there is a id attribute added in an opening tag if we want to change its property 
+        then we need to put the (#)-hash tag in the style tag and write the id name and give 
+        commands. There only can be one id in a specific tag for its own identity.
+</p>
+
+ <span>EXP:
+    <img src="./images/id selector.png" alt="">
+ </span>
+
+ <h2>*Class Selectors :</h2>
+ 
+  <p>When there is a class attribute added in an opening tag and we want to change its property 
+    then we need to put the (.)-dot sign in the style tag and write the class name and give commands.
+</p>
+
+ <span>EXP:
+    <img src="./images/class selector.png" alt="">
+ </span>
+
+ <h2>*Universal Tag Selectors :</h2>
+
+  <p>When we want to change the entire elements then we use the (*)-star sign to change the entire property value.
+</p>
+
+ <span>EXP:
+    <img src="./images/universal tag selector.png" alt="">
+ </span>
+
+  <h2>Multiple Tag Selectors :</h2>
+   
+  <p>When we want to style multiple tags then we write the tag names in the style tag one by 
+    one with a comma and give the commands.
+</p>
+  
+   <span>EXP:
+    <img src="./images/multiple tag selector.png" alt="">
+   </span>
+   </div>
+
+   <div>
+
+    <h2>External Selectors :</h2>
+
+    <p>When we want to style the tag lines in another file and then we want to link them together, that is called external selectors. We need to create a new file and name with .css then we give the commands there and
+       then into the head tag we use the link tag and in href we give that new file link to access 
+       it</p>
+
+   </div>
+</body>
+</html>

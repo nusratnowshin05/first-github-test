@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combinator</title>
+    <link rel="stylesheet" href="./stylefile.css">
+    <style>
+        span, p, li{
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <ul class="list">
+        <li><a href="index.html"> homepage </a></li>
+        <li><a href="combinator.html"> combinator</a></li>
+        <li><a href="css selector.html"> css selector </a></li>
+        <li><a href="boxmodel.html"> box model </a></li>
+    </ul>
+    <div>
+        <h1>CSS Combinator</h1>
+          
+        <p>A combinator is something that defines the relationship between two or more selectors.
+            A CSS selector can contain more than one selector. Between the selectors, we can include a combinator,
+            to create a more specific selection.There are four different combinators in CSS:
+        </p>
+
+        <ol>
+            <li>Descendant Combinator(space)</li>
+            <li>Child Combinator(>)</li>
+            <li>Next Sibling Combinator(+)</li>
+            <li>Subsequent-Sibling Combinator(~)</li>
+        </ol>
+    </div>
+
+    <div>
+
+        <h2>Descendant Combinator :</h2>
+
+        <p>In the parent tag other tags we use are called child tags. So if we want to change 
+           their property in the descendant combinator we need to write the combinator with the 
+           attribute with space and give commands. It’s the same as the external selectors.
+       </p>
+
+       <span>EXP:
+        <img src="./images/descendant combinator.png" alt="">
+       </span>
+
+       <h2>Child Combinator :</h2>
+
+       <p>Only the child tag will take the command from the parent tag. 
+          We need to use the (>) this sign to the relation to understand the command here.</p>
+
+          <span>EXP:
+            <img src="./images/child combinator.png" alt="">
+          </span>
+
+          <h2>Next Sibling Combinator :</h2>
+
+          <p>In the parent tag, the child tag’s class name or the child tag with the child tag next 
+             to it will take the commands. Child tags are each other’s siblings. We need to add the
+             (+) sign to make a connection.
+         </p>
+
+         <span>EXP:
+              <img src="./images/next sibling combinator.png" alt="">
+            </span>
+
+            <h2>Subsequent-Sibling Combinator :</h2>
+
+            <p>We can combine a child tag with any other child tag present in the parent tag. 
+                We make a connection here with (~) this sign.
+           </p>
+
+           <span>EXP:
+            <img src="./images/subsequent-sibling combinator.png" alt="">
+           </span>
+    </div>
+</body>
+</html>
